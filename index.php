@@ -6,6 +6,6 @@
 	<title>vkr</title>
 </head>
 <body>
-	<h1>Привет</h1>
+	<h1>Привет!</h1>
 </body>
 </html>
