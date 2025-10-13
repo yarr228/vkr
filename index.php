@@ -6,6 +6,21 @@
 	<title>vkr</title>
 </head>
 <body>
-	<h1>Привет!211</h1>
+
+
+
+	<form action="php/login.php" method="post">
+		<input type="text" placeholder="Логин" name="login">
+		<input type="text" placeholder="Пароль" name="password">
+		<input type="text" placeholder="Повторить пароль" name="repeatpassword">
+		<button type="submit">Вход</button>
+	</form>
+
+	<form action="php/register.php" method="post">
+		<input type="text" placeholder="Логин" name="login">
+		<input type="text" placeholder="Пароль" name="password">
+		<button type="submit">Регистрация</button>		
+	</form>
+
 </body>
 </html>
